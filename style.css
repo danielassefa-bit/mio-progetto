@@ -1,0 +1,8 @@
+/* Stile di tutta la pagina */
+body {
+  font-family: Arial, sans-serif; /* carattere semplice e leggibile */
+  max-width: 700px;               /* larghezza massima del testo */
+  margin: 40px auto;              /* spazio in alto e pagina al centro */
+  padding: 0 16px;                /* spazio ai lati, utile sul telefono */
+  line-height: 1.5;               /* spazio tra le righe */
+}

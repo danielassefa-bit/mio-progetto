@@ -1,0 +1,6 @@
+# File segreti: non vanno mai su GitHub
+.env
+
+# File creati dal sistema
+.DS_Store
+Thumbs.db
