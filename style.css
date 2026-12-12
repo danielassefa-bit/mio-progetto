@@ -1,6 +1,7 @@
 /* Stile di tutta la pagina */
 body {
   font-family: Arial, sans-serif; /* carattere semplice e leggibile */
+  background-color: lightblue;
   max-width: 700px;               /* larghezza massima del testo */
   margin: 40px auto;              /* spazio in alto e pagina al centro */
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
