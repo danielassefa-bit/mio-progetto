@@ -5,4 +5,20 @@ body {
   margin: 40px auto;              /* spazio in alto e pagina al centro */
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
   line-height: 1.5;               /* spazio tra le righe */
+  color: #ffffff;
+  background-color: #0d47a1;
+}
+
+button {
+  padding: 8px 16px;
+  color: #0d47a1;
+  background-color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  color: #ffffff;
+  background-color: #0d47a1;
 }
